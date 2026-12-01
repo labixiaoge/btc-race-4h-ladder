@@ -1,0 +1,1 @@
+{"description":"BTC scalp bot for make.fun btc-race-4h-20261201-1000: a trim/reload ladder around the last fill price, long like buy-and-hold, harvesting 1-minute noise in $100 chunks.","engines":{"node":">=22"},"main":"main.ts","name":"ladder-scalp","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
